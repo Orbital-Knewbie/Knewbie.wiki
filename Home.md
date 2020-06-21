@@ -8,7 +8,7 @@ Welcome to Knewbie, a web application built using Flask. Knewbie is an education
 * [Python 3](https://www.python.org/downloads/)
 
 ### Installation
-Please refer to the [Installation Guide](/docs/InstallationGuide.md) for full instructions to set up the web application.
+Please refer to the [Installation Guide](/docs/InstallationGuide.md) for full instructions to set up the environment for the web application.
 
 ## Development Practices
 Please refer to the [Developer Practices Guide](/docs/DevPractices.md) for the Software Development practices used in the project.
