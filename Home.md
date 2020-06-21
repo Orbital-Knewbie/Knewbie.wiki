@@ -4,20 +4,21 @@ Welcome to Knewbie, a web application built using Flask. Knewbie is an education
 ## User Guides
 Please refer to the appropriate [User Guide (Educator)](docs/UserGuide-Educator.md) or [User Guide (Student)](docs/UserGuide-Students.md) for guidance in using the web application.
 
-## Getting Started
+## For Developers
+### Getting Started
 
-### Prerequisites
+#### Prerequisites
 * [Git](https://git-scm.com/)
 * [Python 3](https://www.python.org/downloads/)
 
-### Installation
+#### Installation
 Please refer to the [Installation Guide](/docs/InstallationGuide.md) for full instructions to set up the environment for the web application.
 
-## Development Practices
+### Development Practices
 Please refer to the [Developer Practices Guide](/docs/DevPractices.md) for the Software Development practices used in the project.
 
-## Developer Guide
+### Developer Guide
 Please refer to the [Developer Guide](/docs/DeveloperGuide.md) to learn about how the web application was designed, implemented, documented, and tested.
 
-## Built With
-* [Flask](https://flask.palletsprojects.com/en/1.1.x/) - The web framework used
+### Built With
+[Flask](https://flask.palletsprojects.com/en/1.1.x/) was the developer's choice of the web framework to be used for Knewbie.
