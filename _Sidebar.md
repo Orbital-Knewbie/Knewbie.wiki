@@ -1,9 +1,11 @@
  ## Table of Contents
  * [Home](https://github.com/Orbital-Knewbie/Knewbie/wiki)
- * [Installation](https://github.com/Orbital-Knewbie/Knewbie/wiki/Installation---Setting-Up-The-Environment)
 
 ### For Users
  * Student's Guide
  * Educator's Guide
 
-### For Educators
+### For Developers
+ * [Installation](https://github.com/Orbital-Knewbie/Knewbie/wiki/Installation---Setting-Up-The-Environment)
+ * Developer Practices
+ * Developer's Guide
