@@ -40,7 +40,7 @@ cd Python-3.6.10 && ./configure
 make && sudo make install
 ```
 Successfully installing Python 3.6.10 should return you a screen similar to the one shown below.
-![make](images/Make.png)<br>
+![make](https://github.com/Orbital-Knewbie/Knewbie/tree/master/docs/images/Make.png)<br>
 
 ### Installing
 Commands given should be carried out on the command line. Commands were tested on Windows and [WSL](https://docs.microsoft.com/en-us/windows/wsl/about). As mentioned previously, Python 3.6 was used for development.
@@ -52,7 +52,7 @@ git clone https://github.com/Orbital-Knewbie/Knewbie
 cd Knewbie
 ```
 You should see a screen similar to the one below.
-![clone](images/Clone.png)<br>
+![clone](https://github.com/Orbital-Knewbie/Knewbie/tree/master/docs/images/Clone.png)<br>
 
 2. Install, then create a Python 3 [`virtualenv`](https://docs.python-guide.org/dev/virtualenvs/)
 ###### Linux/WSL only
@@ -70,7 +70,7 @@ virtualenv venv
 ```
 source venv/bin/activate
 ```
-![virtualenv](images/EnterVenv.png)<br>
+![virtualenv](https://github.com/Orbital-Knewbie/Knewbie/tree/master/docs/images/EnterVenv.png)<br>
 Entering the `virtualenv`
 ###### Windows only
 ```
@@ -81,7 +81,7 @@ venv\Scripts\activate
 ```
 pip install -r requirements.txt
 ```
-![requirements](images/Requirements.png)<br>
+![requirements](https://github.com/Orbital-Knewbie/Knewbie/tree/master/docs/images/Requirements.png)<br>
 Successful Installation of `requirements.txt` packages
 
 6. Set the environment variable. Note that there is no spacing around `=`.
@@ -99,7 +99,7 @@ set FLASK_APP=run.py
 flask run
 ```
 8. Open up `localhost:5000` on a browser of your choice. You should see the homepage. For users, do read the [User Guide (Educator)](UserGuide-Educator.md) or [User Guide (Student)](UserGuide-Students.md) for guidance on the web application usage. For developers please read the [Developer Guide](DeveloperGuide.md) for Design and Implementation details. Read the [Developer Practices](DevPractices.md) to learn about the Project Management and Technical Development frameworks used in the project.
-![Homepage](images/Homepage.png)<br>
+![Homepage](https://github.com/Orbital-Knewbie/Knewbie/tree/master/docs/images/Homepage.png)<br>
 
 ## Built With
 
