@@ -1,7 +1,8 @@
 # Knewbie
 Welcome to Knewbie, a web application built using Flask. Knewbie is an educational platform targetted at 12 year old students taking mathematics. Knewbie makes use of machine learning (Computerized Adaptive Testing) to provide tailored content to students to maximize their learning growth. More details on features, functionalities will be documented in the respective pages/sections. 
 
-## User Guides
+## For Users
+### User Guides
 Please refer to the appropriate [User Guide (Educator)](docs/UserGuide-Educator.md) or [User Guide (Student)](docs/UserGuide-Students.md) for guidance in using the web application.
 
 ## For Developers
