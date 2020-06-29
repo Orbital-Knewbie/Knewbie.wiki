@@ -1,5 +1,3 @@
-# Installation
-
 ### Prerequisites
 * [Git](https://git-scm.com/)
 * [Python 3](https://www.python.org/downloads/)
