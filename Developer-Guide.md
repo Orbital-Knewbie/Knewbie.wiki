@@ -21,9 +21,9 @@ Refer to the guide [here](/docs/InstallationGuide.md).
 ## 2. Design <a name="design"></a>
 [Flask](https://flask.palletsprojects.com/) is a micro web framework written in [Python](https://www.python.org/). This Web App makes use of the framework for its overall design.
 The rationale behind choosing Flask may be found in the [Development Practices document](/docs/DevPractices.md). 
-The explanation of Diagrams used in this Guide can be found in the [Documentation section below](#doc).
+The explanation of the diagrams used in this Guide can be found in the [Documentation section below](#doc).
 ### 2.1 Architecture <a name="arch"></a>
-![Architecture Design](https://github.com/Orbital-Knewbie/Knewbie/tree/master/docs/diagrams/Architecture.png)
+![Architecture Design](https://github.com/Orbital-Knewbie/Knewbie/blob/master/docs/diagrams/Architecture.png)
 Fig #. Overall Architecture
 
 The [Model-View-Controller (MVC)](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller) is a software design pattern that divides the program logic into the components. While some of the components may have some overlap with the others due to the nature of the Flask framework design, the Web App can still be said to consist of these three main components.
@@ -37,7 +37,7 @@ The Web App will use the [RESTful API](https://restfulapi.net/) architectural st
 
 The *Sequence Diagram* below shows how a `POST` request for a `RegistrationForm` - registering for an account - will cause the different components to interact.
 
-![Architecture Sequence](https://github.com/Orbital-Knewbie/Knewbie/tree/master/docs/diagrams/ArchitectureSequence.png)<br>
+![Architecture Sequence](https://github.com/Orbital-Knewbie/Knewbie/blob/master/docs/diagrams/ArchitectureSequence.png)<br>
 Fig #. Component Interactions for `register`
 
 ### 2.2 Model component <a name="model"></a>
@@ -48,8 +48,8 @@ The Model component includes files:
 ├── cat.py
 └── ...
 ```
-![Model Class](https://github.com/Orbital-Knewbie/Knewbie/tree/master/docs/diagrams/Model.png)
-![Form Class](https://github.com/Orbital-Knewbie/Knewbie/tree/master/docs/diagrams/Form.png)<br>
+![Model Class](https://github.com/Orbital-Knewbie/Knewbie/blob/master/docs/diagrams/Model.png)
+![Form Class](https://github.com/Orbital-Knewbie/Knewbie/blob/master/docs/diagrams/Form.png)<br>
 Fig #. Structure of Model components
 
 The Model component
@@ -68,7 +68,7 @@ The View component includes folders (and all the files within them):
     └── ...
 └── ...
 ``` 
-![View Component](https://github.com/Orbital-Knewbie/Knewbie/tree/master/docs/diagrams/View.png)<br>
+![View Component](https://github.com/Orbital-Knewbie/Knewbie/blob/master/docs/diagrams/View.png)<br>
 Fig #. Structure of View component
 
 The View component consists of the `HTML` templates along with `CSS` styling. 
@@ -91,7 +91,7 @@ The Controller component includes files:
 ├── forum.py
 └── ...
 ```
-![Controller Component](https://github.com/Orbital-Knewbie/Knewbie/tree/master/docs/diagrams/Controller.png)<br>
+![Controller Component](https://github.com/Orbital-Knewbie/Knewbie/blob/master/docs/diagrams/Controller.png)<br>
 Fig #. Structure of Controller Component
 
 The Controller component converts input from View to commands for Model and vice versa.
@@ -104,14 +104,14 @@ The files in this component consist of functions to control the logic of the app
 
 The Sequence Diagram below shows the interactions within the Controller component for the submission of the `RegistrationForm` using a `POST` request from `/register`.
 
-![Controller Sequence](https://github.com/Orbital-Knewbie/Knewbie/tree/master/docs/diagrams/ControllerSequence.png)<br>
+![Controller Sequence](https://github.com/Orbital-Knewbie/Knewbie/blob/master/docs/diagrams/ControllerSequence.png)<br>
 Fig #. Interactions within Controller Component for `register`
 
 ### 2.5 Database <a name="database"></a>
 The database design is centered around the users, quizzes, and forum posts. The *Entity-Relationship (ER) Diagram* below showcases the attributes and relationships used. 
 Explanation of the diagram can be found under the [Documentation section](#er).
 
-![Database](https://github.com/Orbital-Knewbie/Knewbie/tree/master/docs/diagrams/Database.png)<br>
+![Database](https://github.com/Orbital-Knewbie/Knewbie/blob/master/docs/diagrams/Database.png)<br>
 Fig #. Database Design
 
 ## 3. Implementation <a name="implement"></a>
@@ -128,7 +128,7 @@ An overview of user registration had already been provided under the [Architectu
 In line with modern practices, there is also [email verification](https://ux.stackexchange.com/questions/111005/what-is-the-point-of-email-verification), which verifies that the email used belongs to whomever had registered.
 Immediately after the above steps are taken, the User account is still unconfirmed, and certain features will not be accessible. Trying to do so will result in the following page.
 
-![Unconfirmed](https://github.com/Orbital-Knewbie/Knewbie/tree/master/docs/images/Unconfirmed.png)<br>
+![Unconfirmed](https://github.com/Orbital-Knewbie/Knewbie/blob/master/docs/images/Unconfirmed.png)<br>
 Fig #. Unconfirmed webpage
 
 Using the [`ItsDangerous`](https://itsdangerous.palletsprojects.com/) module, a token is generated and a clickable confirmation link will be available from the user's email.
@@ -146,7 +146,7 @@ Updating and/or deletion of the account can be explained quite similarly to the 
 #### 3.1.3 Contact Us
 The Contact Us page is also another example of the `FlaskForm` being used - in this case to communicate with the technical team. Provided is the Sequence Diagram for a `POST` request for a `ContactForm`.
 
-![Contact Sequence](https://github.com/Orbital-Knewbie/Knewbie/tree/master/docs/diagrams/ContactSequence.png)<br>
+![Contact Sequence](https://github.com/Orbital-Knewbie/Knewbie/blob/master/docs/diagrams/ContactSequence.png)<br>
 Fig #. Interactions of Components for a ContactForm
 
 #### 3.1.4 Classes
@@ -154,14 +154,14 @@ Both Students and Educators can be part of Classes. Classes are created to let E
 A simple demonstration of a Student-Educator relationship, along with the Classes is shown in the ER Diagram below.
 Note that the User properties were omitted for brevity - the full database design can still be found earlier in the [Database section](#database).
 
-![Student Educator Classes](https://github.com/Orbital-Knewbie/Knewbie/tree/master/docs/diagrams/UserEntity.png)<br>
+![Student Educator Classes](https://github.com/Orbital-Knewbie/Knewbie/blob/master/docs/diagrams/UserEntity.png)<br>
 Fig #. Relationship of Student-Educator-Class
 
 In the creation of a Class, the Educator will input a name and click a button leading to it being saved in the database. Further information can be found in the User Guide (Educator).
 
 Interactions between are part of peer learning and can enhance the knowledge gained from the platform. 
 The forum created for each class will allow for the clarification of questions students may have.
-The diagram above also demonstrates the relationships between the forum and users.
+The diagram above also demonstrates the relationships between the forum and the users.
 
 ### 3.2 Quiz <a name="quiz"></a>
 #### 3.2.1 Attempt Quiz
@@ -169,13 +169,13 @@ The quiz requires the use of an Adaptive Testing feature which aims to provide t
 Overall, there is a large similarity to previously mentioned features in terms of the interaction with the addition of the Adaptive Testing feature. 
 Below is the Sequence Diagram in completing a quiz.
 
-![Quiz Sequence](https://github.com/Orbital-Knewbie/Knewbie/tree/master/docs/diagrams/QuizSequence.png)<br>
+![Quiz Sequence](https://github.com/Orbital-Knewbie/Knewbie/blob/master/docs/diagrams/QuizSequence.png)<br>
 Fig #. Interactions of Components for a Quiz submission
 
 #### 3.2.2 Create Quiz (Educator only)
 In addition to tailored content, Educators can also create their own `Question` for their own Class. The ER Diagram below zooms in on the relationships used in the creation of quizzes by an Educator.
 
-![Educator Quiz](https://github.com/Orbital-Knewbie/Knewbie/tree/master/docs/diagrams/QuizEntity.png)<br>
+![Educator Quiz](https://github.com/Orbital-Knewbie/Knewbie/blob/master/docs/diagrams/QuizEntity.png)<br>
 Fig #. Relationships of Educators and Quizzes
 
 In creating a Quiz, and its questions, the interactions can be shown in the following Sequence Diagram.
@@ -216,7 +216,7 @@ questions.py
 The general idea used when administering questions can be seen in the following flowchart. This algorithm is used in the general quizzes that will be taken by a student.
 Educator-created quizzes do not use this feature and are detailed in the [earlier section](#quiz).
 
-![Adaptive Testing](https://github.com/Orbital-Knewbie/Knewbie/tree/master/docs/diagrams/AdaptiveFlowchart.png)<br>
+![Adaptive Testing](https://github.com/Orbital-Knewbie/Knewbie/blob/master/docs/diagrams/AdaptiveFlowchart.png)<br>
 Fig #. Flowchart of general adaptive testing algorithm used
 
 ## 4. Documentation <a name="doc"></a>
@@ -262,7 +262,7 @@ This project uses the `unittest` module provided by Python to carry out the test
 nose2 -v
 ```
 
-![Unit Testing Knewbie](https://github.com/Orbital-Knewbie/Knewbie/tree/master/docs/images/unittest.png)<br>
+![Unit Testing Knewbie](https://github.com/Orbital-Knewbie/Knewbie/blob/master/docs/images/unittest.png)<br>
 Fig #. Unit Testing Knewbie<br>
 
 [Codecov](https://codecov.io/) is a tool that goes hand in hand with Unit Testing, and will check for the test coverage of the codebase, based on the Unit Tests.
