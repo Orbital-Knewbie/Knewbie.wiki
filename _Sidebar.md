@@ -7,5 +7,5 @@
 
 ### For Developers
  * [Installation](https://github.com/Orbital-Knewbie/Knewbie/wiki/Installation---Setting-Up-The-Environment)
- * Developer Practices
+ * [Developer Practices](https://github.com/Orbital-Knewbie/Knewbie/wiki/Development-Practices)
  * Developer's Guide
