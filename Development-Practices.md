@@ -1,4 +1,3 @@
-# Development Practices
 This document serves to inform on the Project Management and Technical Development frameworks used in the project.
 ### Table of Contents
 [1. Project Management](#project)<br>
