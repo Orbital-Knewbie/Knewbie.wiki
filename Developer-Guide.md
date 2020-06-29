@@ -1,5 +1,3 @@
-# Knewbie - Developer Guide
-
 ### Table of Contents
 [1. Setting up](#setup)<br>
 [2. Design](#design)<br>
