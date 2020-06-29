@@ -18,7 +18,7 @@ This document serves to inform on the Project Management and Technical Developme
 Software Development is a complex topic that has many models and frameworks. Thankfully for Orbital and our Mentor, the development team had a chance to learn about the many practices used in Software Engineering.
 This section will explain the methodologies and frameworks used in project management.
 ### 1.1 Scrum (Agile Model) <a name="scrum">
-![Scrum](/docs/images/Scrum.png)<br>
+![Scrum](https://github.com/Orbital-Knewbie/Knewbie/blob/master/docs/images/Scrum.png)<br>
 [Scrum](https://en.wikipedia.org/wiki/Scrum_(software_development)) is a framework used under the [Agile software development model](https://en.wikipedia.org/wiki/Agile_software_development), 
 and the general process can be explained in the diagram above. It serves to break a team's work into goals that can be achieved within a certain time frame.
 For our project, Orbital is already designed to have three one-month long periods between each Milestone submission. 
@@ -33,7 +33,7 @@ Improvements discussed on 9 June included the Database Design, Scrum framework a
 it was focused on Milestone 2 requirements which included [Testing](#testing).
 
 ### 1.2 Kanban Boards <a name="kanban">
-![Kanban](/docs/images/Kanban.png)<br>
+![Kanban](https://github.com/Orbital-Knewbie/Knewbie/blob/master/docs/images/Kanban.png)<br>
 Unsurprisingly, GitHub is used as the host for version control with Git, so its features should be used to a great extent in terms of the software engineering aspect of the project.
 [Kanban boards](https://en.wikipedia.org/wiki/Kanban_board) are a feature used under the Projects section of each GitHub repository, and are extremely useful in providing an overview of, and tracking the work at various stages of the project.
 
