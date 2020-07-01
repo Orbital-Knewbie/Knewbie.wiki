@@ -96,7 +96,7 @@ set FLASK_APP=run.py
 ```
 flask run
 ```
-8. Open up `localhost:5000` on a browser of your choice. You should see the homepage. For users, do read the [User Guide (Educator)](UserGuide-Educator.md) or [User Guide (Student)](UserGuide-Students.md) for guidance on the web application usage. For developers please read the [Developer Guide](DeveloperGuide.md) for Design and Implementation details. Read the [Developer Practices](DevPractices.md) to learn about the Project Management and Technical Development frameworks used in the project.
+8. Open up `localhost:5000` on a browser of your choice. You should see the homepage. For users, do read the [User Guide (Educator)](../Educator's-User-Guide) or [User Guide (Student)](../Student's-User-Guide) for guidance on the web application usage. For developers please read the [Developer Guide](../Developer-Guide) for Design and Implementation details. Read the [Developer Practices](../Developer-Practices) to learn about the Project Management and Technical Development frameworks used in the project.
 ![Homepage](https://github.com/Orbital-Knewbie/Knewbie/blob/master/docs/images/Homepage.png)<br>
 
 ## Built With
