@@ -2,8 +2,8 @@
  * [Home](https://github.com/Orbital-Knewbie/Knewbie/wiki)
 
 ### For Users
- * Student's Guide
- * Educator's Guide
+ * Student's User Guide
+ * Educator's User Guide
 
 ### For Developers
  * [Installation](https://github.com/Orbital-Knewbie/Knewbie/wiki/Installation---Setting-Up-The-Environment)
