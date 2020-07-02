@@ -15,94 +15,86 @@
 [4. Frequently Asked Questions (FAQ)](#faq)
 
 ## <a name="intro">1. Introduction</a><br>
-Knewbie is an educational platform that provides tailored content to suit the individual's learning ability. Through the usage of our machine learning algorithm, students will be recommended content based on their current abilities to ensure that they progress at a steady rate and are not exposed to content which they are unable to do from the get go. Hence, this will provide motivation for students where they will be able to celebrate their small successes before gradually, attempting tougher challenges. Read on to find out how to use Knewbie.
+Knewbie is an educational platform that provides tailored content to suit the individual's learning ability. Students will be recommended content based on their current abilities to ensure that they progress at a steady rate. Hence, this will provide motivation for students where they will be able to celebrate their small successes before gradually, attempting tougher challenges. Read on to find out how to use Knewbie.
 
 ## <a name="quickstart">2. Quick Start</a><br>
-1. Access the Knewbie website [here](https://flask-knewbie.herokuapp.com/).
+1. Access the Knewbie [website](https://flask-knewbie.herokuapp.com/).
 
 ![Knewbie Homepage](https://github.com/Orbital-Knewbie/Knewbie/blob/master/docs/images/Homepage.png)
 
-2. Click on register to create a new account (make sure you are creating a student account). Please note, you will need an active email account. If you do not already have one, please create an email before continuing.
+2. Click on register to create a new account (make sure you are creating a student account). As you will need an active email account, please ensure you have an email account before continuing.
 
-3. Enter your **FIRST NAME, LAST NAME**, email, password and click on the register button. Please note, by clicking on the register button, you would have agreed to our terms and conditions as listed [here]. (Not up yet)
+3. Enter your **FIRST NAME, LAST NAME**, email, password and click on register. By clicking on register, you would have agreed to our [terms and conditions]. (Not up yet)
 
 ![Register Page](https://github.com/Orbital-Knewbie/Knewbie/blob/master/docs/images/Register.png)
 
-4. If you have followed the instructions correctly, you will receive a verification link sent to the email address you registered the account with.
+4. You will receive a verification link sent to the email address you registered the account with.
 
-5. Log in to the email and click on the link to verify your account.
+5. Log in to the email and verify your account.
 
 ![Confirmation Email](https://github.com/Orbital-Knewbie/Knewbie/blob/master/docs/images/Confirmation.png)
 
-6. You can now successfully log in using your email and password to access all the features available on our platform!
+6. You can now log in using your email and password!
 
 ## <a name="features">3. Features</a><br>
 ### <a name="pw"> &nbsp; &nbsp; 3.1. Reset Password</a><br>
-&nbsp; &nbsp; &nbsp; &nbsp; 1. If you have forgotten your password, or want to change it, you can do so through this [link](https://flask-knewbie.herokuapp.com/resetpassword).
+&nbsp; &nbsp; &nbsp; &nbsp; 1. If you have forgotten your password, you can [reset it here](https://flask-knewbie.herokuapp.com/resetpassword).
 
-&nbsp; &nbsp; &nbsp; &nbsp; 2. To change your password input the email address you created your account with.
+&nbsp; &nbsp; &nbsp; &nbsp; 2. Input the email address you created your account with.
 
 ![Reset Password](https://github.com/Orbital-Knewbie/Knewbie/blob/master/docs/images/ResetPW.png)
 
 &nbsp; &nbsp; &nbsp; &nbsp; 3. A link will be sent your email address. This link will only be valid for 10 minutes.<br> 
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; If the link expired, you will have to request for a new one.
 
-&nbsp; &nbsp; &nbsp; &nbsp; 4. Log in to your email account and click on the link.
-
 ![Reset Password Email](https://github.com/Orbital-Knewbie/Knewbie/blob/master/docs/images/ResetPWLink.png)
 
-&nbsp; &nbsp; &nbsp; &nbsp; 5. You will be taken to a page to change your password.
+&nbsp; &nbsp; &nbsp; &nbsp; 4. Clicking the link will take you to a page to reset your password.
 
 ![Change Password Page](https://github.com/Orbital-Knewbie/Knewbie/blob/master/docs/images/ChangePW.png)
 
 ### <a name="id"> &nbsp; &nbsp; 3.2. Progress Report</a><br>
-&nbsp; &nbsp; &nbsp; &nbsp; 1. When you create an account, you will be given a unique Knewbie ID which can be used to access your progress report.
+&nbsp; &nbsp; &nbsp; &nbsp; 1. All students are given a unique Knewbie ID which can be used to access their progress report.
 
 ![Knewbie ID](https://github.com/Orbital-Knewbie/Knewbie/blob/master/docs/images/UniqueID.png)
 
-&nbsp; &nbsp; &nbsp; &nbsp; 2. To access your progress report without logging in, the Knewbie ID section is at the bottom of the homepage.
+&nbsp; &nbsp; &nbsp; &nbsp; 2. To access your progress report without logging in, scroll to the bottom of the homepage.
 
 &nbsp; &nbsp; &nbsp; &nbsp; 3. Enter your Knewbie ID to retrieve your progress report.
 
 ![Knewbie ID on the homepage](https://github.com/Orbital-Knewbie/Knewbie/blob/master/docs/images/UniqueIDhome.png)
 
-&nbsp; &nbsp; &nbsp; &nbsp; 4. Keep your unique id confidential or only to people you want to share your progress with (i.e your parents).
+&nbsp; &nbsp; &nbsp; &nbsp; 4. The Knewbie ID is confidential. Share with only people you trust (i.e your parents).
 
-&nbsp; &nbsp; &nbsp; &nbsp; 5. The progress report will show the fopllowing three graphs. <br>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; - Overall progress over time, which gets updated with every quiz (inside of classes or outside) completed. <br>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; - Difficulty progress over time, which shows a percentage of the questions answered correctly, depending on the difficulty. <br>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; - Topical Progress, which displays your proficiency based on the respective topics. 
+&nbsp; &nbsp; &nbsp; &nbsp; 5. The progress report shows the following three graphs. <br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; - <a name="ovprof">Overall progress over time.</a> <br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; - Difficulty progress over time (percentage of the questions answered correctly, depending on difficulty). <br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; - Topical Progress (proficiency based on the respective topics). 
 
 ![Progress Report](https://github.com/Orbital-Knewbie/Knewbie/blob/master/docs/images/ProgressReport.png)
 
 ### <a name="class"> &nbsp; &nbsp; 3.3. Classes</a><br>
-&nbsp; &nbsp; &nbsp; &nbsp; 1. When you have logged in to your acocunt, you will be able to view all your enrolled classes from your dashboard.
+&nbsp; &nbsp; &nbsp; &nbsp; 1. You will be able to view all your enrolled classes from your dashboard.
 
 ![Student Dashboard](https://github.com/Orbital-Knewbie/Knewbie/blob/master/docs/images/ViewClass.png)
 
-&nbsp; &nbsp; &nbsp; &nbsp; 2. When you first begin, you will not have any classes.
+&nbsp; &nbsp; &nbsp; &nbsp; 2. When you first sign up, you will not have any classes.
 
 #### <a name="view"> &nbsp; &nbsp; &nbsp; &nbsp; 3.3.1. Joining A Class</a><br>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 1. Only educators will be able to create an account.
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 1. Only educators will be able to create a class.
 
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 2. When your educator has created a class, they will share a unqiue class code with you.
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 2. When your educator create a class, they will share a class code with you.
 
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 3. Under the Join A Class Section on your dashboard, enter the unique code.
 
 ![Student Dashboard](https://github.com/Orbital-Knewbie/Knewbie/blob/master/docs/images/JoinClass.png)
 
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 4. You are now enrolled in the class.
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 4. Every class has a sidebar to access the various features ([forum](#forum), [quizzes](#quiz), [leaderboard](#score)).
 
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 5. Every class has a sidebar for ease of access to the various features.
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 6. From the sidebar you can access the [forum](#forum), [quizzes](#quiz), [leaderboard](#score).
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 7. You can access any quizzes assigned specifically to your class by your educators as well as all of our [existing tailored quizzes.](#quiz)
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 8. You are able to ask questions on the [forum](#forum) in which teachers can respond to.
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 5. Within the class, you can access quizzes assigned to your class by your educators as well as all of our [existing tailored quizzes.](#quiz)
 
 #### <a name="score"> &nbsp; &nbsp; &nbsp; &nbsp; 3.3.2. Leaderboard</a><br>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 1. You can view the progress report of your classmates for the specific class.
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 1. You can view the progress report of your digital classmates.
 
 ![Leaderboard](https://github.com/Orbital-Knewbie/Knewbie/blob/master/docs/images/Leaderboard.png)
 
@@ -110,37 +102,33 @@ Knewbie is an educational platform that provides tailored content to suit the in
 
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 3. The leaderboard is not meant to be competetive but so you know who to approach for help!
 
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 4. The leaderboard is sorted based on overall proficiency.
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 4. The leaderboard is sorted based on [overall proficiency](#ovprof).
 
 #### <a name="forum"> &nbsp; &nbsp; &nbsp; &nbsp; 3.3.3. Forum</a><br>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 1. Every class comes with a Forum.
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 1. You are free to use the forum to clarify your doubts or reach out to your educator.
 
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 2. You are free to use the forum to clarify your doubts or reach out to your educator.
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 2. The main forum page will display the timestamp of the last post the number of posts as well as the title of the threads.
 
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 3. The main forum page will display the timestamp of the last post the number of posts as well as the title of the threads.
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 3. Students will be able to post a new threads and reply to clarify doubts.
 
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 4. Students will be able to post a new threads and reply to clarify doubts.
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 5. To create a new thread, you have to click on the 'Create A New Thread' button near the top of the page.
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 4. To create a new thread, click on 'Create A New Thread' near the top of the page.
 
 ![Forum](https://github.com/Orbital-Knewbie/Knewbie/blob/master/docs/images/Forum.png)
 
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 6. You will be taken to a new page where you need to input the title of the thread and the message.
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 7. Clicking on post will make your post live.
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 5. Input the title of the thread and the message. Click on post.
 
 ![New Thread](https://github.com/Orbital-Knewbie/Knewbie/blob/master/docs/images/Thread.png)
 
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 8. To view the content of a thread from the forum, you have to click on the thread title.
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 6. To view the content of a thread from the forum, click on the thread title.
 
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 9. You will be able to view the message along with all the other replies.
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 7. You can view the message along with all the other replies.
 
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 10. You will also be able to post a reply, or edit and delete your posts.
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 8. You can post a reply, edit and delete your posts.
 
 ![New Post](https://github.com/Orbital-Knewbie/Knewbie/blob/master/docs/images/Post.png)
 
 ### <a name="quiz"> &nbsp; &nbsp; 3.4. Quizzes</a><br>
-&nbsp; &nbsp; &nbsp; &nbsp; 1. When you have logged in to your acocunt, you will be able to view all the quizzes from your dashboard.
+&nbsp; &nbsp; &nbsp; &nbsp; 1. You can view all tailored quizzes from your dashboard.
 
 &nbsp; &nbsp; &nbsp; &nbsp; 2. Quizzes are sorted into topical and practice quizzes. You can attempt these quizzes at your own time.
 
@@ -152,48 +140,39 @@ Knewbie is an educational platform that provides tailored content to suit the in
 
 ![Example Of A Question](https://github.com/Orbital-Knewbie/Knewbie/blob/master/docs/images/QuizQn.png)
 
-&nbsp; &nbsp; &nbsp; &nbsp; 5. Based on your current ability, questions will be recommended in a way to ensure you improve.
+&nbsp; &nbsp; &nbsp; &nbsp; 5. The quizzes on your dashboard exclude any quizzes assigned by your educators which can be accessed within the class.
 
-&nbsp; &nbsp; &nbsp; &nbsp; 6. The quizzes on your dashboard exclude any quizzes assigned by your educators.
+&nbsp; &nbsp; &nbsp; &nbsp; 6. At the end of the quiz, you will get feedback, displaying the questions you get right and wrong.
 
-&nbsp; &nbsp; &nbsp; &nbsp; 7. Those assigned by your educators can be accessed only within the respective classes.
+&nbsp; &nbsp; &nbsp; &nbsp; 7. The correct answers will not be displayed so that you can learn and re-attempt.
 
-&nbsp; &nbsp; &nbsp; &nbsp; 8. Quizzes assigned by your educators will not make use of the algorithm.
-
-&nbsp; &nbsp; &nbsp; &nbsp; 9. At the end of the quiz, you will get feedback, displaying the questions you get right and wrong.
-
-&nbsp; &nbsp; &nbsp; &nbsp; 10. The correct answers will not be displayed so that you can re-attempt the quiz.
-
-&nbsp; &nbsp; &nbsp; &nbsp; 11. You can access your progress report through your dashboard, or as detailed [here](#id).
+&nbsp; &nbsp; &nbsp; &nbsp; 8. You can access your progress report through your dashboard or [homepage](#id).
 
 ### <a name="customize"> &nbsp; &nbsp; 3.5. Profile Customization</a><br>
 #### <a name="profile"> &nbsp; &nbsp; &nbsp; &nbsp; 3.5.1. Profile Settings</a><br>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 1. You will be able to change certain features from your profile. 
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 1. You can change certain features from your profile. 
 
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 2. When logged in, you can access the settings page from the sidebar directly from your various classes or your dashboard.
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 2. You can access the settings page from the navigation menu.
 
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 3. In the default settings page, you can make changes to your first name, last name, profile picture (avatar). Click 'SAVE'.
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 3. In the default settings page, you can change your first name, last name, and profile picture (avatar). Click 'SAVE'.
 
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 4. You can request for a new Knewbie ID in case it has been compromised.
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 4. You can request for a new Knewbie ID if it has been compromised.
 
 ![Profile Section of Settings](https://github.com/Orbital-Knewbie/Knewbie/blob/master/docs/images/Settings_Default.png)
 
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 5. The account tab is where you can change your password or email associated with your Knewbie Account.
-
 #### <a name="account"> &nbsp; &nbsp; &nbsp; &nbsp; 3.5.2. Account Settings</a><br>
 ![Account Section of Settings](https://github.com/Orbital-Knewbie/Knewbie/blob/master/docs/images/Settings_Account.png)
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 1. In the account tab, you can change your password or email associated with your Knewbie Account.
 
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 1. It is also where you can deactivate your account. This action is irrevocable.
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 2. You can also deactivate your account. This action is irrevocable.
 
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 2. Clicking on it will bring you to a page where you would need to input your email to confirm deactivation of your account.
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 3. Clicking on it will bring you to a page where you would need to input your email to confirm deactivation of your account.
 
 ![Deactivate Account](https://github.com/Orbital-Knewbie/Knewbie/blob/master/docs/images/Deactivate.png)
 
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 3. Upon entering your email, a link will be sent to the email you enterd.
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 4. A link will be sent to the email you entered. The link will last for 10 minutes.
 
 ![Email to Deactivate Account](https://github.com/Orbital-Knewbie/Knewbie/blob/master/docs/images/Deactivate_Email.png)
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 4. The email will contain a link to confirm your deactivation. The link will last for 10 minutes.
 
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 5. Your account will officially be deactivated upon clicking on the link.
 
