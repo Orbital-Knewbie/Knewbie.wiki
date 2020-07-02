@@ -56,12 +56,7 @@ Knewbie is an educational platform that provides tailored content to suit the in
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; If the link expired, you will have to request for a new one.
 
 <p align="center">
-  <img 
-
-
-
-
-src="https://github.com/Orbital-Knewbie/Knewbie/blob/master/docs/images/ResetPWLink.png" alt="Reset Password Email">
+  <img src="https://github.com/Orbital-Knewbie/Knewbie/blob/master/docs/images/ResetPWLink.png" alt="Reset Password Email">
 </p>
 
 &nbsp; &nbsp; &nbsp; &nbsp; 4. Clicking the link will take you to a page to reset your password.
