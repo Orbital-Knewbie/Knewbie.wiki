@@ -38,8 +38,8 @@ Unsurprisingly, GitHub is used as the host for version control with Git, so its 
 
 ### 1.3 UML Diagrams <a name="uml">
 For most people, reading long lines of text to explain a concept can be downright impossible without any diagrams. 
-This project also then uses [UML Diagrams](https://en.wikipedia.org/wiki/Unified_Modeling_Language) to explain the flow of the logic which can be found in abundance in the [Developer Guide](/docs/DeveloperGuide.md).
-Explanations of some of the Diagrams used can also be found in the [Documentation section](/docs/DeveloperGuide.md#doc)
+This project also then uses [UML Diagrams](https://en.wikipedia.org/wiki/Unified_Modeling_Language) to explain the flow of the logic which can be found in abundance in the [Developer Guide](Developer-Guide).
+Explanations of some of the Diagrams used can also be found in the [Documentation section](Developer-Guide#doc)
 
 ### 1.4 Version Control & Code Review <a name="code">
 In a software development project, [version control](https://en.wikipedia.org/wiki/Version_control) is highly essential in making sure that the history of code development is logged.
@@ -55,12 +55,12 @@ Examples of the Version Control & Code Review practice can be found on the [PR p
 [![Build Status](https://travis-ci.org/Orbital-Knewbie/Knewbie.svg?branch=master)](https://travis-ci.org/Orbital-Knewbie/Knewbie)
 [![codecov](https://codecov.io/gh/Orbital-Knewbie/Knewbie/branch/master/graph/badge.svg)](https://codecov.io/gh/Orbital-Knewbie/Knewbie)<br>
 It is important to ensure that the code continues to work even with constant updates. Python's own `unittest` module can be used for Unit Testing, Codecov measures code coverage, while Travis does Integration Tests.
-The [Developer Guide](/docs/DeveloperGuide.md#test) covers testing in greater detail.
+The [Developer Guide](Developer-Guide#test) covers testing in greater detail.
 
 ### 1.6 Qualitative Evaluation <a name="eval">
 A [Cognitive Walkthrough](https://youtu.be/zTKKarQBiX8) by the development team was done and to complement the walkthrough, a self/expert evaluation was used. Heuristic Evaluation - using [Nielsen Heuristics](https://www.nngroup.com/articles/ten-usability-heuristics/) - was used during the evaluation. Details on the 10 heuristics can be found on the link. Some of the heuristics the team managed to address were to make the application match the real world, providing user control and freedom, consistency, error prevention, minimalistic design, error recovery, and finally help and documentation. The walkthroughs served to allow the developers to further improve on Knewbie to make a better user experience.
   
-The team also collected user feedback through surveys. The surveys were done in two phases. In the first phase, users were made to access the user guides for both, the educator, and the student versions. Both of which can be accessed from our wiki page. They were also asked to try out the high-fidelity prototypes for [students](https://tinyurl.com/student-prototype) and [educators](https://tinyurl.com/educator-prototype). The questionnaire can be accesed through this [link](https://docs.google.com/forms/d/e/1FAIpQLSfqpVnPZxy_n7kOyefyc6z8KfAADIJ2PzmKnJkz8RGJlRmKwA/viewform?usp=sf_link). Hence, the feedback were mostly regarding user interface and user experience. A summary of the feedback can be found [here](https://docs.google.com/presentation/d/1UJOuowzHZ3UDkaDXYGBlu7K-hYdSvNNsBbqbsJ8iOfY/edit?usp=sharing). 
+The team also collected user feedback through surveys. The surveys were done in two phases. In the first phase, users were made to access the user guides for both, the educator, and the student versions. Both of which can be accessed from our wiki page. They were also asked to try out the high-fidelity prototypes for [students](https://tinyurl.com/student-prototype) and [educators](https://tinyurl.com/educator-prototype). The questionnaire can be accessed through this [link](https://docs.google.com/forms/d/e/1FAIpQLSfqpVnPZxy_n7kOyefyc6z8KfAADIJ2PzmKnJkz8RGJlRmKwA/viewform?usp=sf_link). Hence, the feedback were mostly regarding user interface and user experience. A summary of the feedback can be found on [these slides](https://docs.google.com/presentation/d/1UJOuowzHZ3UDkaDXYGBlu7K-hYdSvNNsBbqbsJ8iOfY/edit?usp=sharing). 
 
 For the second phase, users were were able to experience the actual Knewbie web application before providing feedback. This included the quality of the applications, bugs, areas for improvement and even feature requests.
 
@@ -75,7 +75,7 @@ It might be helpful to mention that Django - a full-stack web development framew
 ### 2.2 Model View Controller (MVC) <a name="mvc">
 [Model-view-controller](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller) is a software design framework for developing user interfaces, and due to its popularity, was used in the project.
 Its main feature is separation of the different areas of development.
-Further explanation on how it is applied in Flask can be found in the [Developer Guide](DeveloperGuide.md#arch).
+Further explanation on how it is applied in Flask can be found in the [Developer Guide](Developer-Guide#arch).
 
 ### 2.3 RESTful API <a name="rest">
 [REST, which stands for REpresentation State Transfer](https://en.wikipedia.org/wiki/Representational_state_transfer), is an architectural style used in defining constraints for creating web applications.
