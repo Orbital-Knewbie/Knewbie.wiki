@@ -2,10 +2,10 @@
  * [Home](https://github.com/Orbital-Knewbie/Knewbie/wiki)
 
 ### For Users
- * [Student's User Guide](https://github.com/Orbital-Knewbie/Knewbie/wiki/Student's-User-Guide)
- * [Educator's User Guide](https://github.com/Orbital-Knewbie/Knewbie/wiki/Educator's-User-Guide)
+ * [Student's User Guide](Student's-User-Guide)
+ * [Educator's User Guide](Educator's-User-Guide)
 
 ### For Developers
- * [Installation](https://github.com/Orbital-Knewbie/Knewbie/wiki/Installation)
- * [Developer Practices](https://github.com/Orbital-Knewbie/Knewbie/wiki/Development-Practices)
- * [Developer's Guide](https://github.com/Orbital-Knewbie/Knewbie/wiki/Developer-Guide)
+ * [Installation](Installation)
+ * [Development Practices](Development-Practices)
+ * [Developer's Guide](Developer-Guide)
