@@ -7,6 +7,7 @@ This document serves to inform on the Project Management and Technical Developme
 &nbsp; &nbsp; [1.4. Code Review](#code)<br>
 &nbsp; &nbsp; [1.5. Testing](#testing)<br>
 &nbsp; &nbsp; [1.6. Qualitative Evaluation](#eval)<br>
+&nbsp; &nbsp; [1.7. Errors](#errors)<br>
 [2. Technical Development](#tech)<br>
 &nbsp; &nbsp; [2.1. Flask](#flask)<br>
 &nbsp; &nbsp; [2.2. Model View Controller (MVC)](#mvc)<br>
@@ -63,6 +64,18 @@ A [Cognitive Walkthrough](https://youtu.be/zTKKarQBiX8) by the development team 
 The team also collected user feedback through surveys. The surveys were done in two phases. In the first phase, users were made to access the user guides for both, the educator, and the student versions. Both of which can be accessed from our wiki page. They were also asked to try out the high-fidelity prototypes for [students](https://tinyurl.com/student-prototype) and [educators](https://tinyurl.com/educator-prototype). The questionnaire can be accessed through this [link](https://docs.google.com/forms/d/e/1FAIpQLSfqpVnPZxy_n7kOyefyc6z8KfAADIJ2PzmKnJkz8RGJlRmKwA/viewform?usp=sf_link). Hence, the feedback were mostly regarding user interface and user experience. A summary of the feedback can be found on [these slides](https://docs.google.com/presentation/d/1UJOuowzHZ3UDkaDXYGBlu7K-hYdSvNNsBbqbsJ8iOfY/edit?usp=sharing). 
 
 For the second phase, users were were able to experience the actual Knewbie web application before providing feedback. This included the quality of the applications, bugs, areas for improvement and even feature requests.
+
+### 1.7 Errors <a name="errors">
+Through self-evaluation and unit testing, the team discovered that error prevention mechanisms and documentation would greatly improve the User Experience on the web application. We are able to prevent most errors by using Unit Testing & Integration Testing methods earlier, as well as designed error pages from HTTP errors that may occur from typical usage of the site's features. The errors - which include 403, 404, 410, 500 errors - can be found to be handled in the [`errors` directory](https://github.com/Orbital-Knewbie/Knewbie/blob/master/app/errors/handlers.py), with the HTML webpages in the [`templates/errors` directory](https://github.com/Orbital-Knewbie/Knewbie/tree/master/app/templates/errors). The table below shows the messages seen by users for the 4 errors mentioned.
+
+| Status Code               | Message                                                 |
+|---------------------------|---------------------------------------------------------|
+| 403 Forbidden             | You do not have permission to access this page.         |
+| 404 Not Found             | The page you are looking for isn't here.                |
+| 410 Gone                  | The page is permanently deleted.                        |
+| 500 Internal Server Error | There is some issue on our end. Please report this bug! |
+
+An example of a bug that was fixed includes an error faced when submitting no option for the quizzes offered in the app. This will cause a 500 error, due to having no data be sent in the POST request of the submission of the question. This was subsequently prevented when adding a `required` attribute to the `<form>` tag containing the data to be sent, ensuring that a user cannot accidentally answer a question with no data.
 
 ## 2. Technical Development <a name="tech">
 ### 2.1 Flask <a name="flask">
