@@ -31,15 +31,10 @@ Knewbie is an educational platform that provides tailored content to suit the in
 3. As an Educator, remember to switch your view to the Educator registration form. 
 
 <p align="center">
-  <img width="460" height="300" src="https://github.com/Orbital-Knewbie/Knewbie/blob/master/docs/images/SwitchView.png" alt="Initial Register Page">
+  <img width="460" height="300" src="https://github.com/Orbital-Knewbie/Knewbie/blob/master/docs/images/Register.png" alt="Initial Register Page">
 </p>
 
 4. Enter your **FIRST NAME, LAST NAME**, email, password and click on the register button. Please note, by clicking on the register button, you would have agreed to our terms and conditions as listed [here]. (Not up yet)
-
-<p align="center">
-  <img width="460" height="300" src="https://github.com/Orbital-Knewbie/Knewbie/blob/master/docs/images/Edu.png" alt="Educator's Register Page">
-</p>
-
 
 5. If you have followed the instructions correctly, you will receive a verification link sent to the email address you registered the account with.
 
@@ -114,7 +109,7 @@ Knewbie is an educational platform that provides tailored content to suit the in
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 3. You will be taken to a new page to create the questions in your quiz.
 
 <p align="center">
-  <img width="460" height="300" src="https://github.com/Orbital-Knewbie/Knewbie/blob/master/docs/images/CreateQn.png" alt="Create Quiz">
+  <img width="460" height="300" src="https://github.com/Orbital-Knewbie/Knewbie/blob/master/docs/images/Create_Qn.png" alt="Create Quiz">
 </p>
 
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 4. Currently, we only support MCQs. Any question you submit will be stored in our database and may appear in our tailored content.
@@ -235,7 +230,9 @@ Knewbie is an educational platform that provides tailored content to suit the in
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 5. The account tab is where you can change your password or email associated with your Knewbie Account.
 
 #### <a name="account"> &nbsp; &nbsp; &nbsp; &nbsp; 3.3.2. Account Settings</a><br>
-![Account Section of Settings](https://github.com/Orbital-Knewbie/Knewbie/tree/master/docs/images/Settings_Account.png)
+<p align="center">
+  <img width="460" height="300" src="https://github.com/Orbital-Knewbie/Knewbie/blob/master/docs/images/Settings_Account.png" alt="Account Section of Settings">
+</p>
 
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 1. It is also where you can deactivate your account. This action is irrevocable.
 
