@@ -16,11 +16,11 @@
 [7. Frequently Asked Questions (FAQ)](#faq)<br>
 
 ## 1. Setting up <a name="setup"></a>
-Refer to the guide [here](/docs/InstallationGuide.md).
+Refer to the guide [here](Installation).
 
 ## 2. Design <a name="design"></a>
 [Flask](https://flask.palletsprojects.com/) is a micro web framework written in [Python](https://www.python.org/). This Web App makes use of the framework for its overall design.
-The rationale behind choosing Flask may be found in the [Development Practices document](/docs/DevPractices.md). 
+The rationale behind choosing Flask may be found in the [Development Practices document](Development-Practices). 
 The explanation of the diagrams used in this Guide can be found in the [Documentation section below](#doc).
 ### 2.1 Architecture <a name="arch"></a>
 ![Architecture Design](https://github.com/Orbital-Knewbie/Knewbie/blob/master/docs/diagrams/Architecture.png)
@@ -43,13 +43,14 @@ Fig #. Component Interactions for `register`
 ### 2.2 Model component <a name="model"></a>
 The Model component includes files:
 ```
-├── forms.py
+├── *
+    └── forms.py
 ├── models.py
-├── cat.py
+├── quiz
+    └── cat.py
 └── ...
 ```
 ![Model Class](https://github.com/Orbital-Knewbie/Knewbie/blob/master/docs/diagrams/Model.png)
-![Form Class](https://github.com/Orbital-Knewbie/Knewbie/blob/master/docs/diagrams/Form.png)<br>
 Fig #. Structure of Model components
 
 The Model component
@@ -58,6 +59,8 @@ The Model component
 * defines the various `FlaskForm`s used.
 * defines `Student` used in CAT, explained under [Implementation](#adaptive)
 * does not depend on the other components.
+
+The `FlaskForm` is used in two scenarios. They are converted into `<form>` tags and fields in HTML and allow POST requests to be made, with built-in CSRF protection. These requests may or may not include data with them, depending on the use case.
 
 ### 2.3 View component <a name="view"></a>
 The View component includes folders (and all the files within them):
@@ -83,12 +86,19 @@ The View component
 ### 2.4 Controller component <a name="control"></a>
 The Controller component includes files:
 ```
-├── views.py
+├── *
+    └── views.py
 ├── decorator.py
-├── questions.py
-├── email.py
+├── quiz
+    └── questions.py
+├── *
+    ├── email.py
+    └── profile.py
 ├── token.py
-├── forum.py
+├── forum
+    └── forum.py
+├── group
+    └── group.py
 └── ...
 ```
 ![Controller Component](https://github.com/Orbital-Knewbie/Knewbie/blob/master/docs/diagrams/Controller.png)<br>
@@ -140,8 +150,7 @@ Account details include the user's login information, name, and statistics havin
 * Currently, there are 2 different types of a `User` that can register for an account in the application - Student and Educator.
 
 Overall, account details can be retrieved simply by doing a `GET` request at the appropriate URLs provided that the user is authenticated.
-Updating and/or deletion of the account can be explained quite similarly to the registration procedure mentioned, in that there is the submission, validation, and saving of the information being updated. <br>
-{Screenshots to be added} <br>
+Updating and/or deletion of the account can be explained quite similarly to the registration procedure mentioned, in that there is the submission, validation, and saving of the information being updated. Details can be found in the [User Guide](https://github.com/Orbital-Knewbie/Knewbie/wiki/Student's-User-Guide#---35-profile-customization).<br>
 
 #### 3.1.3 Contact Us
 The Contact Us page is also another example of the `FlaskForm` being used - in this case to communicate with the technical team. Provided is the Sequence Diagram for a `POST` request for a `ContactForm`.
@@ -164,8 +173,8 @@ The forum created for each class will allow for the clarification of questions s
 The diagram above also demonstrates the relationships between the forum and the users.
 
 ### 3.2 Quiz <a name="quiz"></a>
-#### 3.2.1 Attempt Quiz
-The quiz requires the use of an Adaptive Testing feature which aims to provide tailored content to suit the user's ability, explained in a [later section](#adaptive). 
+#### 3.2.1 Attempt Quiz (Tailored)
+The tailored quiz requires the use of an Adaptive Testing feature which aims to provide tailored content to suit the user's ability, explained in a [later section](#adaptive). 
 Overall, there is a large similarity to previously mentioned features in terms of the interaction with the addition of the Adaptive Testing feature. 
 Below is the Sequence Diagram in completing a quiz.
 
@@ -185,7 +194,7 @@ Fig #. Interactions of Components for a Quiz Creation
 
 When attempting a quiz created by an educator, it is different from the general quiz mentioned in the earlier Section 3.2.1. 
 In this case, there is no adaptive testing, so the questions are given as they were added by the educator.
-The User Guide (Educator) demonstrates the creation of such a quiz, and the User Guide (Student) showcases attempting the quiz.
+The [User Guide (Educator)](Educator's-User-Guide#-----322-creating-a-quiz) demonstrates the creation of such a quiz, and the [User Guide (Student)](Student's-User-Guide#---34-quizzes) showcases attempting the quiz.
 To the Student, both quizzes are similar in front-end design. The only difference is the back-end implementation of retrieving the next question.
 
 
@@ -207,8 +216,9 @@ More information on the parameters can be found on [CatSim's documentation](http
 
 Use of CatSim can be found in the files:
 ```
-cat.py
-questions.py
+└── quiz
+    ├── cat.py
+    └── questions.py
 ```
 
 > **_DISCLAIMER:_**  The proficiency and parameters used in Knewbie's current implementation have no research behind them. Due to the limited resources of the development team, the CatSim provided function `catsim.cat.generate_item_bank` was used to create simulated parameters for the questions, and `catsim.initialization.RandomInitializer().initialize()` was used to generate simulated proficiencies for each user. In the future, post-Orbital, it may be possible to obtain a much larger dataset with more accurate parameters.
