@@ -266,6 +266,8 @@ Fig #. Entity Relationship Diagram Notation <br>
 ## 5. Testing <a name="test"></a>
 [![Build Status](https://travis-ci.org/Orbital-Knewbie/Knewbie.svg?branch=master)](https://travis-ci.org/Orbital-Knewbie/Knewbie)
 [![codecov](https://codecov.io/gh/Orbital-Knewbie/Knewbie/branch/master/graph/badge.svg)](https://codecov.io/gh/Orbital-Knewbie/Knewbie)<br>
+For this section, the team also obtained information from [CS2103 SE Book Adapated](https://nus-cs2103-ay1920s2.github.io/website/se-book-adapted/chapters/testing.html#unit-testing) to aid us in understanding the different types of Testing involved, which may also prove useful to the reader.
+
 With the constant updates to the code, there is a need to conduct [Unit Testing](https://en.wikipedia.org/wiki/Unit_testing) to ensure that sections of the code continue to work.
 This project uses the `unittest` module provided by Python to carry out the tests. As an example of testing, using the following command, we will be able to see our test results from the command line.
 ```
