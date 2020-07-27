@@ -24,7 +24,7 @@ The rationale behind choosing Flask may be found in the [Development Practices d
 The explanation of the diagrams used in this Guide can be found in the [Documentation section below](#doc).
 ### 2.1 Architecture <a name="arch"></a>
 ![Architecture Design](https://github.com/Orbital-Knewbie/Knewbie/blob/master/docs/diagrams/Architecture.png)
-Fig #. Overall Architecture
+Fig 1. Overall Architecture
 
 The [Model-View-Controller (MVC)](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller) is a software design pattern that divides the program logic into the components. While some of the components may have some overlap with the others due to the nature of the Flask framework design, the Web App can still be said to consist of these three main components.
 * [Model](#model): Manages data, logic and rules of application
@@ -38,7 +38,7 @@ The Web App will use the [RESTful API](https://restfulapi.net/) architectural st
 The *Sequence Diagram* below shows how a `POST` request for a `RegistrationForm` - registering for an account - will cause the different components to interact.
 
 ![Architecture Sequence](https://github.com/Orbital-Knewbie/Knewbie/blob/master/docs/diagrams/ArchitectureSequence.png)<br>
-Fig #. Component Interactions for `register`
+Fig 2. Component Interactions for `register`
 
 ### 2.2 Model component <a name="model"></a>
 The Model component includes files:
@@ -51,7 +51,7 @@ The Model component includes files:
 └── ...
 ```
 ![Model Class](https://github.com/Orbital-Knewbie/Knewbie/blob/master/docs/diagrams/Model.png)
-Fig #. Structure of Model components
+Fig 3. Structure of Model components
 
 The Model component
 * stores `User` data.
@@ -72,7 +72,7 @@ The View component includes folders (and all the files within them):
 └── ...
 ``` 
 ![View Component](https://github.com/Orbital-Knewbie/Knewbie/blob/master/docs/diagrams/View.png)<br>
-Fig #. Structure of View component
+Fig 4. Structure of View component
 
 The View component consists of the `HTML` templates along with `CSS` styling. 
 Templates also have `Jinja` syntax, which is a templating language. 
@@ -102,7 +102,7 @@ The Controller component includes files:
 └── ...
 ```
 ![Controller Component](https://github.com/Orbital-Knewbie/Knewbie/blob/master/docs/diagrams/Controller.png)<br>
-Fig #. Structure of Controller Component
+Fig 5. Structure of Controller Component
 
 The Controller component converts input from View to commands for Model and vice versa.
 The files in this component consist of functions to control the logic of the application, ranging from email verification to quiz question generation. It is important to note that in Flask, there is a file specific to route the various URLs along with their HTTP methods to the right function - which in this case is `views.py`. This function can display a webpage (View component), or redirect to another function. As such, the main interaction between the View and Controller component will happen here. The other files under the Controller component would then be mainly used to interact with the Model component.
@@ -115,14 +115,14 @@ The files in this component consist of functions to control the logic of the app
 The Sequence Diagram below shows the interactions within the Controller component for the submission of the `RegistrationForm` using a `POST` request from `/register`.
 
 ![Controller Sequence](https://github.com/Orbital-Knewbie/Knewbie/blob/master/docs/diagrams/ControllerSequence.png)<br>
-Fig #. Interactions within Controller Component for `register`
+Fig 6. Interactions within Controller Component for `register`
 
 ### 2.5 Database <a name="database"></a>
 The database design is centered around the users, quizzes, and forum posts. The *Entity-Relationship (ER) Diagram* below showcases the attributes and relationships used. 
 Explanation of the diagram can be found under the [Documentation section](#er).
 
 ![Database](https://github.com/Orbital-Knewbie/Knewbie/blob/master/docs/diagrams/Database.png)<br>
-Fig #. Database Design
+Fig 7. Database Design
 
 ## 3. Implementation <a name="implement"></a>
 This section describes some noteworthy details on how certain features are implemented.
@@ -139,7 +139,7 @@ In line with modern practices, there is also [email verification](https://ux.sta
 Immediately after the above steps are taken, the User account is still unconfirmed, and certain features will not be accessible. Trying to do so will result in the following page.
 
 ![Unconfirmed](https://github.com/Orbital-Knewbie/Knewbie/blob/master/docs/images/Unconfirmed.png)<br>
-Fig #. Unconfirmed webpage
+Fig 8. Unconfirmed webpage
 
 Using the [`ItsDangerous`](https://itsdangerous.palletsprojects.com/) module, a token is generated and a clickable confirmation link will be available from the user's email.
 From the [Database Design](#database), the `User` properties `confirmed` and `confirmed_on` will be updated when the account is confirmed, to be `True` and the current `datetime` respectively.
@@ -156,7 +156,7 @@ Updating and/or deletion of the account can be explained quite similarly to the 
 The Contact Us page is also another example of the `FlaskForm` being used - in this case to communicate with the technical team. Provided is the Sequence Diagram for a `POST` request for a `ContactForm`.
 
 ![Contact Sequence](https://github.com/Orbital-Knewbie/Knewbie/blob/master/docs/diagrams/ContactSequence.png)<br>
-Fig #. Interactions of Components for a ContactForm
+Fig 9. Interactions of Components for a ContactForm
 
 #### 3.1.4 Classes
 Both Students and Educators can be part of Classes. Classes are created to let Educators monitor their students progress collectively, and also can allow interaction between Educators and Students as well as Students with other Students using the forum.
@@ -164,7 +164,7 @@ A simple demonstration of a Student-Educator relationship, along with the Classe
 Note that the User properties were omitted for brevity - the full database design can still be found earlier in the [Database section](#database).
 
 ![Student Educator Classes](https://github.com/Orbital-Knewbie/Knewbie/blob/master/docs/diagrams/UserEntity.png)<br>
-Fig #. Relationship of Student-Educator-Class
+Fig 10. Relationship of Student-Educator-Class
 
 In the creation of a Class, the Educator will input a name and click a button leading to it being saved in the database. Further information can be found in the User Guide (Educator).
 
@@ -179,18 +179,18 @@ Overall, there is a large similarity to previously mentioned features in terms o
 Below is the Sequence Diagram in completing a quiz.
 
 ![Quiz Sequence](https://github.com/Orbital-Knewbie/Knewbie/blob/master/docs/diagrams/QuizSequence.png)<br>
-Fig #. Interactions of Components for a Quiz submission
+Fig 11. Interactions of Components for a Quiz submission
 
 #### 3.2.2 Create Quiz (Educator only)
 In addition to tailored content, Educators can also create their own `Question` for their own Class. The ER Diagram below zooms in on the relationships used in the creation of quizzes by an Educator.
 
 ![Educator Quiz](https://github.com/Orbital-Knewbie/Knewbie/blob/master/docs/diagrams/QuizEntity.png)<br>
-Fig #. Relationships of Educators and Quizzes
+Fig 12. Relationships of Educators and Quizzes
 
 In creating a Quiz, and its questions, the interactions can be shown in the following Sequence Diagram.
 
 {Create Quiz Sequence} <br>
-Fig #. Interactions of Components for a Quiz Creation
+Fig 13. Interactions of Components for a Quiz Creation
 
 When attempting a quiz created by an educator, it is different from the general quiz mentioned in the earlier Section 3.2.1. 
 In this case, there is no adaptive testing, so the questions are given as they were added by the educator.
@@ -227,7 +227,7 @@ The general idea used when administering questions can be seen in the following 
 Educator-created quizzes do not use this feature and are detailed in the [earlier section](#quiz).
 
 ![Adaptive Testing](https://github.com/Orbital-Knewbie/Knewbie/blob/master/docs/diagrams/AdaptiveFlowchart.png)<br>
-Fig #. Flowchart of general adaptive testing algorithm used
+Fig 14. Flowchart of general adaptive testing algorithm used
 
 ## 4. Documentation <a name="doc"></a>
 The Diagrams in this Guide were created and defined with [PlantUML](https://plantuml.com/). The source code can be found in the [diagrams folder](https://github.com/Orbital-Knewbie/Knewbie/tree/master/docs/diagrams).
@@ -241,7 +241,7 @@ The Class and Sequence Diagrams used have their own notation and can be explaine
 * Methods
 
 ![Class Diagram Notation](https://nus-cs2103-ay1920s2.github.io/website/book/uml/classDiagrams/classes/what/images/basicNotation.png) <br>
-Fig #. Class Diagram Notation<br>
+Fig 15. Class Diagram Notation<br>
 
 **Sequence Diagrams** show the sequence of events as time events and include, for a specific operation:
 * Entities
@@ -251,7 +251,7 @@ Fig #. Class Diagram Notation<br>
 * returned values
 
 ![Sequence Diagram Notation](https://nus-cs2103-ay1920s2.github.io/website/book/uml/sequenceDiagrams/basic/images/notation.png) <br>
-Fig #. Sequence Diagram Notation<br>
+Fig 16. Sequence Diagram Notation<br>
 
 ### 4.2 Entity Relationship Diagrams <a name="er"></a>
 The [Entity Relationship Diagrams](https://www.smartdraw.com/entity-relationship-diagram/) used to describe databases include:
@@ -260,7 +260,7 @@ The [Entity Relationship Diagrams](https://www.smartdraw.com/entity-relationship
 * Cardinality - using the Information Engineering Style for its notation
 
 ![Entity Relationship Notation](https://wcs.smartdraw.com/entity-relationship-diagram/img/information-engineering-style.jpg?bn=1510011165) <br>
-Fig #. Entity Relationship Diagram Notation <br>
+Fig 17. Entity Relationship Diagram Notation <br>
 
 
 ## 5. Testing <a name="test"></a>
@@ -275,7 +275,7 @@ nose2 -v
 ```
 
 ![Unit Testing Knewbie](https://github.com/Orbital-Knewbie/Knewbie/blob/master/docs/images/unittest.png)<br>
-Fig #. Unit Testing Knewbie<br>
+Fig 18. Unit Testing Knewbie<br>
 
 [Codecov](https://codecov.io/) is a tool that goes hand in hand with Unit Testing, and will check for the test coverage of the codebase, based on the Unit Tests.
 This allows the developers to understand which areas of the code may need more attention and possibly rigorous testing.
